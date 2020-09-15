@@ -7,7 +7,6 @@ I am going to create a flyer in Publisher about a college sport event from NAIA 
 I used Publisher to create the flyer and Github
   ## <u> Problem statement </u>
 
-
 # <u> Methodology </u>
 ![](https://i.postimg.cc/vmN0j99B/2.png)
 I went to a new file and looked for a flyer that was already made. I picked one.
@@ -23,11 +22,10 @@ Inserted a picture from downloads
 ![](https://i.postimg.cc/MKmdwgRg/7.png)
 ![](https://i.postimg.cc/Vks4k4Wv/8.png)
 I changed a color Scheme in page design
-
-
+![](https://i.postimg.cc/90n8Q00B/2020-09-14-3.png)
+Final flyer
 # <u> Results </u>
 A flyer to promote people to go and see women's soccer to have a different way to entertainment
-# Conclusion
 # <u> References </u>
 Publisher 
 Online logos from wedsites
