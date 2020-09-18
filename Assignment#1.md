@@ -37,4 +37,4 @@ The public got information given by the announcement because the event was succe
 # <u> References </u>
 Publisher 
 Github
-Online logos from wedsites
+Online logos from websites (https://www.moval.edu/wp-content/uploads/2018/06/Athletic-Logo-500x500.png)
