@@ -10,6 +10,7 @@ I used Publisher to create the flyer, online website, and Github.
   ## <u> Problem statement </u>
 Lack of attraction to the public, the material is not suitable, the announcement is not understandable.
 # <u> Methodology </u>
+Firstly, I opened Publisher on my computer.
 ![](https://i.postimg.cc/vmN0j99B/2.png)
 I went to a new file and looked for a flyer that was already made. I picked one.
 ![](https://i.postimg.cc/HW56ZrLY/1.png)
