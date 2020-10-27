@@ -6,7 +6,7 @@ Create a spreadsheet excel for purchasing and reporting old car inventory for a 
   ## <u> Details of all items used </u> 
 I used excel to create the spreadsheet, website, and Github.
   ## <u> Problem statement </u>
-To look for the amount of selling cars of 2019 to 2020.
+To look for the amount of selling cars 2019 and 2020.
 # <u> Methodology </u>
  I added all information about the cars.
 ![](https://i.postimg.cc/zvSP6cJx/1.png)
@@ -60,20 +60,13 @@ Final chart with all data updated.
 ![](https://i.postimg.cc/JztP5nB6/15.png)
 ![](https://i.postimg.cc/jS9vgbHs/16.png)
 
-
- 
-
-
-
-
-
-# <u> Future work </u>
+ # <u> Future work </u>
 To resolve the problems and avoid them in a future project.
 # <u> Results </u>
-A flyer to promote people to go and see women's soccer to have a different way of entertainment.
+Result s about selling cars 2019 and 2020.
 # <u> Conclusion# <u>
-The public got information given by the announcement because the event was successful
+To know the value of each car by putting some formulas in excel.
 # <u> References </u>
-Publisher 
 Github
-Online logos from websites (https://www.moval.edu/wp-content/uploads/2018/06/Athletic-Logo-500x500.png)
+Excel
+Cars models wedside
