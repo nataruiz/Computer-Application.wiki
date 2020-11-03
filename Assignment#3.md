@@ -36,14 +36,16 @@ Then I looked for the average with this formula (=AVERAGE(B2:E2)).
 ![](https://i.postimg.cc/HLwycz8L/9.png)
 
 I selected all data and looked for the best chart to see the results. 
+ ![](https://i.postimg.cc/MTGFKddC/10.png)
+![](https://i.postimg.cc/bwhDXMvw/12.png)
+![](https://i.postimg.cc/cLBKdmKM/13.png)
 
  # <u> Future work </u>
-To resolve the problems and avoid them in a future project.
+Showing in a visual way all the results from the data
 # <u> Results </u>
-Result s about selling cars 2019 and 2020.
+Selecting all the data showing in a charts
 # <u> Conclusion# <u>
-To know the value of each car by putting some formulas in excel.
+There is a different kind of charts depending on the data.
 # <u> References </u>
 Github
 Excel
-Cars models wedside
