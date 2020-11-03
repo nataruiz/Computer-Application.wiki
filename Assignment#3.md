@@ -6,7 +6,7 @@ Create a spreadsheet excel to generate a visual chats display using multiple tab
   ## <u> Details of all items used </u> 
 I used excel to create the spreadsheet and Github.
   ## <u> Problem statement </u>
-To look for a data expressing in different kind of graphics.
+To look for a data expressing in different kind of graphics. Payments, survey, and Average grade.
 # <u> Methodology </u>
  Firts of all, I put payments monthly as Food, Transport, Collage, Rent, Services (Water, Light, and Gas).
 ![](https://i.postimg.cc/NFfmwXMj/1.png)
