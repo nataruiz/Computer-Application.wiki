@@ -39,7 +39,8 @@ I selected all data and looked for the best chart to see the results.
 Finals charts
  ![](https://i.postimg.cc/MTGFKddC/10.png)
 ![](https://i.postimg.cc/bwhDXMvw/12.png)
-![](https://i.postimg.cc/cLBKdmKM/13.png)
+![](https://i.postimg.cc/HLwycz8L/9.png)
+
 
  # <u> Future work </u>
 Showing in a visual way all the results from the data
