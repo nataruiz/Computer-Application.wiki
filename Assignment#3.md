@@ -1,7 +1,7 @@
 # <u> Abstract
-This project is up to make use of Excel charts, i.e., Spark line, tabular, pie chart. Generating a visual chart display using multiple tabs. 
+This project is up to make use of Excel charts, i.e., Spark line, Columns, pie chart. Generating a visual chart display using multiple tabs. 
 # <u> Introduction </u>
-Create a spreadsheet excel to generate a visual chats display using multiple tabs as Spark line, tabular, pie chart.
+Create a spreadsheet excel to generate a visual chats display using multiple tabs as Spark line, Columns, pie chart.
 
   ## <u> Details of all items used </u> 
 I used excel to create the spreadsheet and Github.
@@ -36,6 +36,7 @@ Then I looked for the average with this formula (=AVERAGE(B2:E2)).
 ![](https://i.postimg.cc/HLwycz8L/9.png)
 
 I selected all data and looked for the best chart to see the results. 
+Finals charts
  ![](https://i.postimg.cc/MTGFKddC/10.png)
 ![](https://i.postimg.cc/bwhDXMvw/12.png)
 ![](https://i.postimg.cc/cLBKdmKM/13.png)
