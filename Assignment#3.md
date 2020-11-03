@@ -36,11 +36,6 @@ Then I looked for the average with this formula (=AVERAGE(B2:E2)).
 ![](https://i.postimg.cc/HLwycz8L/9.png)
 
 I selected all data and looked for the best chart to see the results. 
-![](https://i.postimg.cc/HnH6w9QX/10.png)
-
-Final chart with all data updated.
-![](https://i.postimg.cc/JztP5nB6/15.png)
-![](https://i.postimg.cc/jS9vgbHs/16.png)
 
  # <u> Future work </u>
 To resolve the problems and avoid them in a future project.
