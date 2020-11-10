@@ -28,7 +28,7 @@ Done all with GPA DATA.
 QUERY 1 I went to Query design and added criteria. 	Looking for a GPA Major than 2. (GPA > 2)
 ![](https://i.postimg.cc/gkWvgnmX/7.png)
 
-QUERY 2:  I was looking for someone who lives in Spain. (Country =Spain).  
+QUERY 2: I was looking for someone who lives in Spain. (Country =Spain).  
 ![](https://i.postimg.cc/VksXcpSz/8.png)
 ![](https://i.postimg.cc/QxJcwhd6/9.png)
 
@@ -44,12 +44,11 @@ QUERY 5: I was looking for a person who was from Colombia and with a GPA major t
 ![](https://i.postimg.cc/MHy1W8bp/14.png)
 ![](https://i.postimg.cc/0jgpRNS4/16.png)
 
-    # <u> Future work </u>
+# <u> Future work </u>
 To make big databases in this format. Access Microsoft
-    # <u> Results </u>
+# <u> Results </u>
 I found the required information from all female students.
-    # <u> Conclusion# <u>
+ # <u> Conclusion </u>
 There is a platform to create databases that shows the information that you want to look at.
-    # <u> References </u>
-Github
-Access Databases
+ # <u> References </u>
+Github, Access Databases.
