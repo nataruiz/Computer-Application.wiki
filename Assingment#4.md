@@ -44,20 +44,12 @@ QUERY 5: I was looking for a person who was from Colombia and with a GPA major t
 ![](https://i.postimg.cc/MHy1W8bp/14.png)
 ![](https://i.postimg.cc/0jgpRNS4/16.png)
 
-
-
-
-
-
-
-
-
- # <u> Future work </u>
-Showing in a visual way all the results from the data
-# <u> Results </u>
-Selecting all the data showing in a charts
-# <u> Conclusion# <u>
-There is a different kind of charts depending on the data.
+    # <u> Future work </u>
+To make big databases in this format. Access Microsoft
+    # <u> Results </u>
+I found the required information from all female students.
+    # <u> Conclusion# <u>
+There is a platform to create databases that shows the information that you want to look at.
 # <u> References </u>
 Github
-Excel
+Access Databases
